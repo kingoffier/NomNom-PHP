@@ -1,0 +1,622 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400..700;1,400..700&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+.page {
+  width: 100%;
+  min-height: 370vh;
+  background-color: #f2f2f2;
+}
+.center {
+  background-color: white;
+  width: 68%;
+  min-height: 370vh;
+  margin: 0 auto;
+}
+.title {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+h1 {
+  font-size: 48px;
+  line-height: 50px;
+  font-family: "Roboto", sans-serif;
+  font-weight: 900;
+  text-align: center;
+  margin: 45px 0 30px;
+}
+.options {
+  width: 70%;
+  display: flex;
+  margin-top: 2%;
+  justify-content: center;
+}
+.portions {
+  width: 13%;
+  display: flex;
+  align-items: center;
+}
+.likes {
+  width: 13%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pot {
+  width: 30px;
+  margin-bottom: 10px;
+}
+.p1 {
+  font-family: "Roboto", sans-serif;
+  margin-left: 15%;
+  font-size: 15px;
+  width: 100%;
+}
+.p2 {
+  font-family: "Roboto", sans-serif;
+  margin-left: 15%;
+  font-size: 13px;
+  margin-bottom: 2%;
+  width: 100%;
+}
+.stopwatch {
+  width: 23px;
+  margin-bottom: 5px;
+}
+.strip {
+  width: 1.5px;
+  height: 35px;
+  background-color: rgb(186, 184, 184);
+  margin-left: 5%;
+}
+.saves {
+  display: flex;
+  align-items: center;
+  margin-left: 5%;
+  width: 38%;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.best {
+  width: 20px;
+}
+.arrow {
+  width: 10px;
+  margin-left: 3%;
+}
+.saves p {
+  font-family: "Roboto", sans-serif;
+  margin-left: 4%;
+  font-size: 13px;
+}
+.like {
+  width: 20px;
+}
+.countlikes {
+  font-family: "Roboto", sans-serif;
+  margin-left: 15%;
+  font-size: 13px;
+}
+.countsaves {
+  color: red !important;
+  font-size: 11px !important;
+  margin-left: 8% !important;
+}
+.dishnameblock {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.dishname {
+  display: flex;
+  margin-top: 5%;
+  width: 90%;
+  justify-content: center;
+}
+.dishname img {
+  width: 50%;
+}
+.description {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+.alldescription {
+  display: flex;
+  width: 90%;
+}
+.author {
+  display: flex;
+  align-items: center;
+  border: 1px solid #b8b8b8;
+  position: relative;
+  margin: 30px 0 40px;
+  padding: 20px;
+  justify-content: center;
+  height: 100%;
+}
+legend {
+  text-align: center;
+  padding-left: 1%;
+  padding-right: 1%;
+  letter-spacing: 0.5px;
+  font-size: 11px;
+  line-height: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-weight: 400;
+  color: black;
+  text-transform: uppercase;
+}
+.centerauthor {
+  width: 95%;
+  display: flex;
+  height: 80%;
+}
+.leftAvatar {
+  width: 50%;
+  display: flex;
+}
+.leftAvatar img {
+  width: 50px;
+  border-radius: 20px;
+}
+.rightAvatar {
+  width: 50%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.rightAvatar button {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 10px;
+  line-height: 14px;
+  padding: 10px 30px;
+  border-color: #d9d9d9;
+  color: black;
+  font: 10px "Roboto", sans-serif;
+  border: 1px solid #d9d8d8;
+  border-radius: 3px;
+  transition: color 0.3s ease-in;
+  background-color: transparent;
+  cursor: pointer;
+  outline: none;
+  height: 70%;
+}
+.userinfo {
+  margin-left: 5%;
+  margin-top: 2%;
+}
+.name {
+  font: 13px / 23px PT Serif, Georgia, serif;
+  line-height: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.countrecipe {
+  font: 9px / 1 Roboto, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-top: 10%;
+}
+.recipehistory {
+  display: flex;
+  width: 90%;
+  flex-direction: column;
+}
+.recipehistory p {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  font-family: PT Serif, sans-serif;
+  line-height: 35px;
+}
+.calories {
+  margin-top: 5%;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+}
+.caloriestitle {
+  text-transform: uppercase;
+  font-family: PT Serif, Georgia, serif;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1;
+  letter-spacing: 1px;
+  margin: 10px 0;
+  display: block;
+  text-align: center;
+  margin-bottom: 15px;
+}
+.countcalories {
+  display: flex;
+  justify-content: center;
+}
+.option {
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 1%;
+}
+.optionname {
+  font-family: "Roboto", sans-serif;
+  margin-bottom: 15px;
+  font-size: 8px;
+  line-height: 23px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+.numbercalories {
+  font-family: PT Serif, serif;
+  font-weight: bold;
+}
+.caloriesname {
+  text-transform: uppercase;
+  font-family: PT Serif, Georgia, serif;
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 1;
+  letter-spacing: 1px;
+  margin: 10px 0;
+  display: block;
+  text-align: center;
+  margin-bottom: 15px;
+}
+.ingridients {
+  display: flex;
+  width: 90%;
+  margin-top: 5%;
+  flex-direction: column;
+}
+.ingridientstitle {
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1;
+  letter-spacing: 1px;
+  margin: 10px 0;
+  display: block;
+  font-family: PT Serif;
+}
+.allingridients {
+  margin-top: 4%;
+}
+.ingridient {
+  display: flex;
+}
+.ingridientname {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 33px;
+  font-family: PT Serif, sans-serif;
+  white-space: nowrap;
+  letter-spacing: 1px;
+}
+.ingridientstrip {
+  flex-grow: 1;
+  border-bottom: 1px solid #d9d9d9;
+  height: 24px;
+  margin: 0 10px !important;
+}
+.ingridientgram {
+  font-style: normal;
+  font-weight: normal;
+  line-height: 33px;
+  font-family: PT Serif, sans-serif;
+  white-space: nowrap;
+  font-size: 13px;
+  margin-top: 2px;
+}
+.instruction {
+  display: flex;
+  width: 90%;
+  margin-top: 5%;
+  flex-direction: column;
+}
+.step {
+  display: flex;
+  margin-top: 4%;
+  padding-bottom: 2%;
+}
+.step img {
+  width: 45%;
+  height: 50%;
+}
+.stepformula {
+  width: 40%;
+  margin-left: 10%;
+  display: flex;
+}
+.numberstep {
+  font-family: PT Serif, Georgia, serif;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 33px;
+  font-weight: 900;
+  display: inline;
+  padding-right: 15px;
+}
+.stepdescription {
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 33px;
+  font-family: PT Serif, sans-serif;
+  display: inline;
+}
+.allLoader {
+  width: 100%;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.recipetip {
+  width: 90%;
+  margin-top: 5%;
+  margin-bottom: 10%;
+  display: flex;
+}
+.centerrecipetip {
+  font-family: PT Serif, Georgia, serif;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 16px;
+  line-height: 33px;
+  padding: 40px;
+  margin: 0 auto;
+}
+.loader {
+  font-weight: bold;
+  font-family: sans-serif;
+  font-size: 30px;
+  animation: l1 1s linear infinite alternate;
+}
+.loader:before {
+  content: "Loading...";
+}
+@keyframes l1 {
+  to {
+    opacity: 0;
+  }
+}
+.titlehistory {
+  font-weight: bold !important;
+  text-align: center;
+}
+.addtobook {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.removefrombook {
+  width: 100%;
+  display: none;
+  align-items: center;
+}
+.modalBackdrop1 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.modal1 {
+  background: white;
+  padding: 120px;
+  border-radius: 10px;
+  text-align: center;
+  font-family: Roboto, sans-serif;
+}
+.modal1 button {
+  border-radius: 4px;
+  border: 1px solid #284a5e;
+  background: #27485d;
+  box-shadow: 0px 2px 2px 2px rgba(204, 204, 204, 0.1);
+  color: white;
+  width: 100%;
+  font-size: 16px;
+  margin-top: 22px;
+  padding: 10px;
+  font-weight: 500;
+  line-height: 24px;
+  cursor: pointer;
+}
+@media (max-width: 1119px) {
+  h1 {
+    font-size: 40px;
+  }
+  .saves p {
+    font-family: "Roboto", sans-serif;
+    margin-left: 4%;
+    font-size: 12px;
+  }
+  .p2 {
+    font-size: 12px;
+  }
+  .p1 {
+    font-size: 12px;
+  }
+  .options {
+    width: 90%;
+  }
+}
+@media (max-width: 856px) {
+  .strip {
+    margin-left: 10%;
+  }
+  h1 {
+    font-size: 35px;
+  }
+}
+@media (max-width: 610px) {
+  .name {
+    font-size: 10px;
+  }
+  .rightAvatar button {
+    font: 8px "Roboto", sans-serif;
+  }
+  .strip {
+    margin-left: 15%;
+  }
+  h1 {
+    font-size: 30px;
+  }
+}
+@media (max-width: 560px) {
+  .strip {
+    display: none;
+  }
+  .options {
+    width: 100%;
+  }
+  .portions {
+    width: 25%;
+  }
+  .leftAvatar {
+    width: 70%;
+  }
+  .rightAvatar button {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 10px;
+    line-height: 14px;
+    padding: 5px 14px;
+    border-color: #d9d9d9;
+    color: black;
+    font-size: 7px;
+    border: 1px solid #d9d8d8;
+    border-radius: 3px;
+    transition: color 0.3s ease-in;
+    background-color: transparent;
+    cursor: pointer;
+    outline: none;
+    height: 70%;
+  }
+  .rightAvatar {
+    width: 30%;
+  }
+  .userinfo {
+    margin-top: 0%;
+  }
+}
+@media (max-width: 473px) {
+  .optionname {
+    font-size: 6px;
+  }
+  .recipehistory p {
+    font-size: 16px;
+  }
+  .ingridientstitle {
+    font-size: 10px;
+  }
+  .ingridientname {
+    font-size: 13px;
+  }
+  .ingridientgram {
+    font-size: 10px;
+  }
+  .stepdescription {
+    font-size: 13px;
+  }
+  .numberstep {
+    font-size: 13px;
+  }
+  h1 {
+    font-size: 25px;
+  }
+  .centerauthor {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .rightAvatar {
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+  }
+  .rightAvatar button {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 10px;
+    line-height: 14px;
+    padding: 10px 30px;
+    border-color: #d9d9d9;
+    color: black;
+    font: 10px "Roboto", sans-serif;
+    border: 1px solid #d9d8d8;
+    border-radius: 3px;
+    transition: color 0.3s ease-in;
+    background-color: transparent;
+    cursor: pointer;
+    outline: none;
+    height: 70%;
+  }
+  .leftAvatar {
+    width: 100%;
+    align-items: center;
+  }
+  .pot {
+    width: 25px;
+  }
+  .stopwatch {
+    width: 18px;
+  }
+  .best {
+    width: 17px;
+  }
+  .like {
+    width: 18px;
+  }
+  .saves p {
+    font-family: "Roboto", sans-serif;
+    margin-left: 4%;
+    font-size: 10px;
+  }
+  .p2 {
+    font-size: 10px;
+  }
+  .portions:nth-child(1) {
+    width: 18%;
+  }
+}
+@media (max-width: 396px) {
+  h1 {
+    font-size: 22px;
+  }
+  .pot {
+    width: 20px;
+  }
+  .stopwatch {
+    width: 15px;
+  }
+  .best {
+    width: 15px;
+  }
+  .like {
+    width: 15px;
+  }
+  .stepformula {
+    margin-left: 5%;
+    width: 100%;
+  }
+  .ingridientname {
+    font-size: 10px;
+  }
+  .numberstep {
+    padding-right: 5px;
+}
+}

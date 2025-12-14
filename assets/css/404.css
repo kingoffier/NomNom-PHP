@@ -1,0 +1,84 @@
+:root {
+  --warm-beige: #f9f4e8;
+  --wood-brown: #a1887f;
+  --accent-orange: #d2691e;
+  --text-dark: #4a4a4a;
+}
+body {
+  font-family: "Lato", "Segoe UI", sans-serif;
+  background: var(--warm-beige);
+  color: var(--text-dark);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+}
+.container {
+  max-width: 800px;
+  padding: 30px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  position: relative;
+  overflow: hidden;
+}
+h1 {
+  font-family: "Dancing Script", cursive;
+  font-size: 3.5rem;
+  color: var(--accent-orange);
+  margin: 0;
+}
+.subtitle {
+  font-size: 1.4rem;
+  color: var(--wood-brown);
+  margin: 15px 0;
+}
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  margin: 10px 5px;
+  background: var(--accent-orange);
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--accent-orange);
+  color: var(--accent-orange);
+}
+.floating-sheet {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 3rem;
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+  .container {
+    padding: 20px;
+  }
+}
